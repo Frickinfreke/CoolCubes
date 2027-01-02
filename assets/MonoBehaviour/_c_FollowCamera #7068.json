@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 185
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 7,
+    "m_PathID": 173
+  },
+  "m_Name": "",
+  "flyCam": 0,
+  "fov": 0.0,
+  "camPosOffset": {
+    "x": 0.0,
+    "y": 14.0,
+    "z": -8.0
+  },
+  "cameraTargetOffset": {
+    "x": 0.0,
+    "y": 2.6,
+    "z": 1.0
+  },
+  "startCamPosOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "startTargetOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "followSpeedCamera": 0.3,
+  "followSpeedTarget": 0.3,
+  "cameraMode": 0,
+  "distanceToPlayer": 0.0
+}
